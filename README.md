@@ -1,7 +1,6 @@
 # Hi, I'm Wazeen Hasan 👋
 
-### Software Developer | Laravel & PHP | Electronics & IT Graduate | IoT Enthusiast
-
+### Software Developer | Laravel & PHP | Electronics & IT Graduate | Aspiring IoT Developer
 I'm an Electronics & IT graduate with a background in software development, industrial automation and technology education.
 
 I enjoy building practical software solutions and continuously improving my technical skills. My current focus is on Laravel and PHP development, with a long-term interest in full-stack engineering, AI and IoT applications.
