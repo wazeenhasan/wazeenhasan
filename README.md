@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hi, I'm Wazeen Hasan 👋
 
-<!--
-**wazeenhasan/wazeenhasan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | Laravel & PHP | Electronics & IT Graduate | IoT Enthusiast
 
-Here are some ideas to get you started:
+I'm an Electronics & IT graduate with a background in software development, industrial automation and technology education.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical software solutions and continuously improving my technical skills. My current focus is on Laravel and PHP development, with a long-term interest in full-stack engineering, AI and IoT applications.
+
+### 🚀 What I'm Working On
+
+- Developing web applications using Laravel and PHP.
+- Strengthening my backend development and database skills.
+- Building practical projects and documenting my development journey.
+- Exploring the MERN stack and modern software engineering practices.
+- Gradually moving towards IoT development using ESP32.
+
+### 🛠️ Technologies & Tools
+
+**Currently Working With**
+
+- PHP
+- Laravel
+- MySQL / MariaDB
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+**Exploring and Learning**
+
+- React
+- Node.js
+- MongoDB
+- ESP32
+- IoT Development
+
+**Development Tools**
+
+- Visual Studio Code
+- XAMPP
+- Composer
+- Git
+
+### 📌 Featured Project
+
+**Laravel Product Management System**
+
+A web-based application demonstrating CRUD operations and product image management.
+
+🔗 [View Project](https://github.com/wazeenhasan/laravel-product-management)
+
+### 🎓 Background
+
+- B.Sc. (Special) in Electronics & IT
+- Experience in software development and industrial automation.
+- Experience in Demonstrating and Lecturing in Electronics and Information Technology.
+
+### 📫 Connect With Me
+
+- GitHub: [@wazeenhasan](https://github.com/wazeenhasan)
+
+---
+
+*Always learning, building and improving.*
